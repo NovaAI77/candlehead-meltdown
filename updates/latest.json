@@ -1,9 +1,9 @@
 {
- "version": "1.5",
+ "version": "1.6",
  "base": "1.2",
- "file": "wickhead-1.5.pck",
- "bytes": 5248616,
- "sha256": "4ddfad8d32073bcc9f09cc253a69a99fa943d84c282e0906e276eb9910fc7295",
- "note": "Kris Kindle is here for the holidays. Hard to push over, swings a candy cane, and he brought his own chimney. Gone after January 6.",
+ "file": "wickhead-1.6.pck",
+ "bytes": 10784284,
+ "sha256": "d1dee951bd6ef60c2a3331ca48df28c56b5d9e937b92326261c44dd0bc033215",
+ "note": "New map: The Back Hall. One long floor and two giants. She watches whoever is losing. Don't stand under his moustache. Press M or X on the pick screen.",
  "page": "https://7thdaysoftware.com"
 }
