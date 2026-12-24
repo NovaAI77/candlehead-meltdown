@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | 7th Day Software</title>
+<meta name="description" content="Found a bug in one of our games or apps? Tell us about it here.">
+<link rel="canonical" href="https://7thdaysoftware.com/contact/">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:site_name" content="7th Day Software"><meta property="og:title" content="Contact | 7th Day Software"><meta property="og:description" content="Found a bug in one of our games or apps? Tell us about it here."><meta property="og:url" content="https://7thdaysoftware.com/contact/"><meta property="og:image" content="https://7thdaysoftware.com/img/share_home.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<style>
+body{margin:0;background:#fff}
+.f{display:flex;flex-direction:column;gap:8px;font-weight:600}.f small{font-weight:400;font-size:16px;color:#55555c}
+.i{font:inherit;font-weight:400;color:#0e0e10;background:#fff;border:2px solid #0e0e10;border-radius:0;padding:13px 14px;min-height:54px;width:100%;box-sizing:border-box}.i:focus{outline:3px solid #f0441a;outline-offset:0}
+.go{font:inherit;font-weight:700;font-stretch:106%;font-size:19px;background:#0e0e10;color:#fff;border:0;padding:18px 34px;cursor:pointer}.go:hover{background:#c22f0c}
+a{color:#0e0e10;text-decoration:none}a:hover{color:#c22f0c}
+</style>
+</head>
+<body><div style="font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; color: #0e0e10; background: #ffffff; font-size: 18px; line-height: 1.5; min-height: 100vh; overflow-x: hidden; overflow-x: clip">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; padding: 26px 4vw">
+<a href="/" style="display: flex; align-items: center; gap: 14px; font-weight: 700; font-stretch: 112%; min-height: 44px">
+<svg width="38" height="26" viewBox="0 0 38 26" aria-hidden="true"><g fill="#0e0e10"><rect x="0" y="8" width="3" height="18"></rect><rect x="5" y="8" width="3" height="18"></rect><rect x="10" y="8" width="3" height="18"></rect><rect x="15" y="8" width="3" height="18"></rect><rect x="20" y="8" width="3" height="18"></rect><rect x="25" y="8" width="3" height="18"></rect></g><rect x="30" y="0" width="8" height="26" fill="#f0441a"></rect></svg>
+<span>7th Day Software</span></a>
+<nav aria-label="Main" style="display: flex; gap: 6px 34px; flex-wrap: wrap; font-size: 17px; font-weight: 500">
+<a href="/games/" style="min-height: 44px; display: flex; align-items: center">Games</a>
+<a href="/software/" style="min-height: 44px; display: flex; align-items: center">Software</a>
+</nav>
+</header>
+
+<section style="background: #f0441a; padding: clamp(56px, 9vw, 128px) 4vw clamp(28px, 4vw, 52px)">
+<h1 style="margin: 0; font-size: clamp(46px, 9.4vw, 134px); line-height: .92; letter-spacing: -.04em; font-weight: 800; font-stretch: 120%">Found a bug?</h1>
+</section>
+
+<section style="padding: clamp(40px, 6vw, 84px) 4vw; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px 72px">
+<div style="max-width: 27em">
+<p style="margin: 0 0 18px; font-size: 21px; line-height: 1.45; color: #45454b">Tell us what broke and we'll go fix it. Questions and ideas are welcome too.</p>
+<p style="margin: 0 0 18px; color: #45454b">For a bug, say what you were doing right before it happened. In WickHead, the version number is at the bottom right of the menu.</p>
+<p style="margin: 0; font-size: 16px; color: #55555c">Kids: leave out your full name, and ask a grown-up before adding an email address.</p>
+</div>
+<form id="contact" action="https://formsubmit.co/webmaster@7thdaysoftware.com" method="POST" style="display: flex; flex-direction: column; gap: 24px; max-width: 640px">
+<input type="hidden" name="_subject" id="subject" value="I found a bug Vince.. "><input type="hidden" name="_template" value="table"><input type="hidden" name="_next" value="https://7thdaysoftware.com/contact/thanks/">
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 24px">
+<label class="f">What's this about?<select class="i" name="About" id="about"><option>A bug</option><option>A question</option><option>An idea</option><option>Something else</option></select></label>
+<label class="f">Which one?<select class="i" name="Game or app" id="app"><option>WickHead</option><option>Table Hockey</option><option>NB Card Desk</option><option>This website</option><option>None of these</option></select></label>
+</div>
+<label class="f">What happened?<textarea class="i" name="Message" rows="7" required style="resize: vertical"></textarea></label>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 24px">
+<label class="f">Version<input class="i" type="text" name="Version" autocomplete="off"><small>If you know it</small></label>
+<label class="f">Your email<input class="i" type="email" name="email" autocomplete="email"><small>Only if you'd like a reply</small></label>
+</div>
+<div><button class="go" type="submit">Send it</button></div>
+<p style="margin: 0; font-size: 16px; color: #55555c">Messages are delivered by FormSubmit. You can also email <a href="mailto:webmaster@7thdaysoftware.com?subject=I%20found%20a%20bug%20Vince..%20" style="border-bottom: 2px solid #f0441a">webmaster@7thdaysoftware.com</a>.</p>
+</form>
+</section>
+
+<footer style="background: #0e0e10; color: #d8d8dc; padding: 44px 4vw; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px 40px; font-size: 16px">
+<span>© 2026 7th Day Software.</span>
+<span style="display: flex; flex-wrap: wrap; gap: 6px 28px"><a href="/games/" style="color: #ffffff">Games</a><a href="/software/" style="color: #ffffff">Software</a><a href="/contact/" style="color: #ffffff">Contact</a><a href="/contact/?about=bug" style="color: #ffffff">Report a bug</a></span>
+</footer>
+</div>
+<script>
+{const q=new URLSearchParams(location.search),a=document.getElementById('about'),p=document.getElementById('app'),s=document.getElementById('subject');
+const n={wickhead:'WickHead',hockey:'Table Hockey',desk:'NB Card Desk'}[q.get('app')];if(n)p.value=n;
+const f=()=>{s.value=a.value==='A bug'?'I found a bug Vince.. ':a.value+' from 7thdaysoftware.com'};a.addEventListener('change',f);f()}
+</script>
+</body>
+</html>
