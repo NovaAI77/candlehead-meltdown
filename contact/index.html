@@ -41,7 +41,7 @@ a{color:#0e0e10;text-decoration:none}a:hover{color:#c22f0c}
 <p style="margin: 0; font-size: 16px; color: #55555c">Kids: leave out your full name, and ask a grown-up before adding an email address.</p>
 </div>
 <form id="contact" action="https://api.web3forms.com/submit" method="POST" style="display: flex; flex-direction: column; gap: 24px; max-width: 640px">
-<input type="hidden" name="subject" id="subject" value="I found a bug Vince.. "><input type="hidden" name="from_name" value="7th Day Software website">
+<input type="hidden" name="subject" id="subject" value="I found a bug"><input type="hidden" name="from_name" value="7th Day Software website">
 <input type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true" style="display: none">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 24px">
 <label class="f">What's this about?<select class="i" name="About" id="about"><option>A bug</option><option>A question</option><option>An idea</option><option>Something else</option></select></label>
@@ -55,7 +55,7 @@ a{color:#0e0e10;text-decoration:none}a:hover{color:#c22f0c}
 <div><button class="go" type="submit" id="go">Send it</button></div>
 <p id="told" role="status" tabindex="-1" style="margin: 0; padding: 18px 20px; font-size: 19px; font-weight: 600; background: #ececef; border-left: 8px solid #f0441a" hidden></p>
 <div id="byhand" hidden><a class="go" id="mailto" href="mailto:webmaster@7thdaysoftware.com" style="display: inline-block; color: #ffffff">Open it in my email</a></div>
-<p style="margin: 0; font-size: 16px; color: #55555c">You can also email <a href="mailto:webmaster@7thdaysoftware.com?subject=I%20found%20a%20bug%20Vince..%20" style="border-bottom: 2px solid #f0441a">webmaster@7thdaysoftware.com</a>.</p>
+<p style="margin: 0; font-size: 16px; color: #55555c">You can also email <a href="mailto:webmaster@7thdaysoftware.com?subject=I%20found%20a%20bug" style="border-bottom: 2px solid #f0441a">webmaster@7thdaysoftware.com</a>.</p>
 </form>
 </section>
 
@@ -68,7 +68,7 @@ a{color:#0e0e10;text-decoration:none}a:hover{color:#c22f0c}
 {const KEY='8a4c3996-251d-4e8a-b613-c2c44c3a401a',TO='webmaster@7thdaysoftware.com';
 const $=i=>document.getElementById(i),q=new URLSearchParams(location.search),F=$('contact'),a=$('about'),s=$('subject'),m=$('msg'),go=$('go'),told=$('told');
 const n={wickhead:'WickHead',hockey:'Table Hockey',desk:'NB Card Desk'}[q.get('app')];if(n)$('app').value=n;
-const subj=()=>{s.value=a.value==='A bug'?'I found a bug Vince.. ':a.value+' from 7thdaysoftware.com'};a.addEventListener('change',subj);subj();
+const subj=()=>{s.value=a.value==='A bug'?'I found a bug':a.value+' from 7thdaysoftware.com'};a.addEventListener('change',subj);subj();
 const tell=(t,hand)=>{told.textContent=t;told.hidden=false;$('byhand').hidden=!hand;
  if(hand){const d=new FormData(F),x=['Game or app','Version'].filter(k=>d.get(k)).map(k=>k+': '+d.get(k)).join('\r\n')+'\r\n\r\n'+d.get('Message').slice(0,1500);$('mailto').href='mailto:'+TO+'?subject='+encodeURIComponent(s.value)+'&body='+encodeURIComponent(x)}
  told.scrollIntoView({block:'center',behavior:'smooth'})};
