@@ -1,2 +1,2 @@
 # only website files get published as pages
-exclude: ["paper characters", README.md, Super_Moves_Preview.mp4]
+exclude: [README.md]
