@@ -1,9 +1,10 @@
-# WickHead
+# 7th Day Software website
 
-A scary-funny fighting game with paper-doll candle people in an old wax museum. Put out their flame, then hit them.
+The website at [7thdaysoftware.com](https://7thdaysoftware.com). Every change on `main` goes live by itself.
 
-A 7th Day Software game.
+- `index.html`, `games/`, `software/`, `contact/`: the pages
+- `img/`: pictures and the trailer
+- `CNAME`: the web address. Keep it, or the site loses its name.
+- `updates/`: WickHead's newest patch. **Keep it here.** Installed copies of the game fetch their updates from this folder.
 
-**Download:** see [Releases](https://github.com/NovaAI77/candlehead-meltdown/releases) for Windows and Linux. The game updates itself after that.
-
-`updates/` holds the newest patch, which the game fetches by itself.
+WickHead's downloads and art are in the [wickhead repo](https://github.com/NovaAI77/wickhead).
